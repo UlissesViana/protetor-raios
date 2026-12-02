@@ -1,0 +1,37 @@
+  {
+  "armado": false,
+
+  "tensao_min": 100,
+  "tensao_max": 140,
+  "interrupcao_min_ms": 500,
+  "interrupcoes_max": 3,
+  "janela_interrupcoes_min": 30,
+  "queda_continua_s": 60,
+
+  "raio_km": 15,
+  "raios_max": 3,
+  "janela_raios_min": 15,
+  "raio_imediato_km": 5,
+
+  "rede_desliga_pc": true,
+  "rede_aciona_disjuntor": true,
+  "raio_desliga_pc": true,
+  "raio_aciona_disjuntor": true,
+  "atraso_disjuntor_s": 90,
+
+  "servo_repouso": 0,
+  "servo_acionado": 90,
+  "servo_tempo_ms": 1500,
+  "pulso_botao_pc": false,
+  "pulso_botao_ms": 500,
+
+  "as3935_interno": true,
+  "as3935_ruido": 2,
+  "as3935_watchdog": 2,
+  "as3935_spike": 2,
+  "as3935_min_raios": 1,
+  "as3935_mascarar_perturbadores": false,
+  "as3935_tun_cap": -1,
+
+  "intervalo_config_s": 300
+}
