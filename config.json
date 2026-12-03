@@ -26,9 +26,9 @@
   "pulso_botao_ms": 500,
 
   "as3935_interno": true,
-  "as3935_ruido": 7,
-  "as3935_watchdog": 10,
-  "as3935_spike": 10,
+  "as3935_ruido": 2,
+  "as3935_watchdog": 4,
+  "as3935_spike": 4,
   "as3935_min_raios": 1,
   "as3935_mascarar_perturbadores": false,
   "as3935_tun_cap": 0,
