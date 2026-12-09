@@ -29,7 +29,7 @@
   "as3935_ruido": 0,
   "as3935_watchdog": 0,
   "as3935_spike": 0,
-  "as3935_min_raios": 1,
+  "as3935_min_raios": 0,
   "as3935_mascarar_perturbadores": false,
   "as3935_tun_cap": 0,
 
